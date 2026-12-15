@@ -2,19 +2,29 @@
 
 ### *A Full-Stack Laravel Platform for Campus Recruitment, Internship Management, Student Career Development, and Institutional Placement Analytics*
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php\&logoColor=white)" alt="PHP"/>   \<img src="[https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel\&logoColor=white)" alt="Laravel"/>   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/Blade-Templates-FF2D20?logo=laravel&logoColor=white](https://img.shields.io/badge/Blade-Templates-FF2D20?logo=laravel\&logoColor=white)" alt="Blade"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/>   \<img src="[https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-7-646CFF?logo=vite\&logoColor=white)" alt="Vite"/>   \<img src="[https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/Testing-PHPUnit_12-366488?logo=php&logoColor=white](https://img.shields.io/badge/Testing-PHPUnit_12-366488?logo=php\&logoColor=white)" alt="PHPUnit"/>   \<img src="[https://img.shields.io/badge/Platform-Web_Application-2563EB](https://img.shields.io/badge/Platform-Web_Application-2563EB)" alt="Platform"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Blade-Templates-FF2D20?logo=laravel&logoColor=white" alt="Blade"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Testing-PHPUnit_12-366488?logo=php&logoColor=white" alt="PHPUnit"/>
+  <img src="https://img.shields.io/badge/Platform-Web_Application-2563EB" alt="Platform"/>
+</p>
 
 ---
 
 ## 🌐 Project Links & Overview
 
-| Resource                      | Link                                                           |
-| ----------------------------- | -------------------------------------------------------------- |
-| 💻 GitHub Repository          | [https://github.com/atharvkavitake/CareerConnect.git](https://github.com/atharvkavitake/CareerConnect.git)                       |
-| 🌐 Local Application          | [http://127.0.0.1:8000](http://127.0.0.1:8000)                 |
-| 📘 Laravel Documentation      | [https://laravel.com/docs/13.x](https://laravel.com/docs/13.x) |
-| 🎨 Tailwind CSS Documentation | [https://tailwindcss.com/docs](https://tailwindcss.com/docs)   |
-| ⚡ Vite Documentation          | [https://vite.dev/guide/](https://vite.dev/guide/)             |
+| Resource | Link |
+|---|---|
+| 💻 GitHub Repository | Add your CareerConnect repository URL |
+| 🌐 Local Application | [http://127.0.0.1:8000](http://127.0.0.1:8000) |
+| 📘 Laravel Documentation | [Laravel 13 Documentation](https://laravel.com/docs/13.x) |
+| 🎨 Tailwind CSS Documentation | [Tailwind CSS](https://tailwindcss.com/docs) |
+| ⚡ Vite Documentation | [Vite](https://vite.dev/guide/) |
 
 **Deployment Architecture:** Laravel Application + MySQL Database + Blade Frontend + Vite Asset Pipeline.
 
@@ -76,18 +86,18 @@ flowchart TD
 
 ### Application Architecture
 
-| Layer            | Technology                   | Responsibility                             |
-| ---------------- | ---------------------------- | ------------------------------------------ |
-| Presentation     | Blade, HTML, CSS, JavaScript | User interface and interactions            |
-| Styling          | Tailwind CSS v4              | Responsive styling and design system       |
-| Asset Management | Vite 7                       | Frontend asset compilation                 |
-| Application      | Laravel 13                   | Business logic and application workflows   |
-| Authentication   | Laravel Authentication       | Login, registration and session management |
-| Authorization    | Role-Based Access Control    | Role-specific access restrictions          |
-| ORM              | Eloquent ORM                 | Database models and relationships          |
-| Database         | MySQL                        | Persistent application data                |
-| File Storage     | Laravel Private Storage      | Resume and document management             |
-| Testing          | PHPUnit 12                   | Automated application testing              |
+| Layer | Technology | Responsibility |
+|---|---|---|
+| Presentation | Blade, HTML, CSS, JavaScript | User interface and interactions |
+| Styling | Tailwind CSS v4 | Responsive styling and design system |
+| Asset Management | Vite 7 | Frontend asset compilation |
+| Application | Laravel 13 | Business logic and application workflows |
+| Authentication | Laravel Authentication | Login, registration and session management |
+| Authorization | Role-Based Access Control | Role-specific access restrictions |
+| ORM | Eloquent ORM | Database models and relationships |
+| Database | MySQL | Persistent application data |
+| File Storage | Laravel Private Storage | Resume and document management |
+| Testing | PHPUnit 12 | Automated application testing |
 
 ---
 
@@ -351,12 +361,12 @@ The selected theme is designed to persist across page navigation and browser ref
 
 CareerConnect provides role-specific dashboard statistics.
 
-| Dashboard         | Key Statistics                                                 |
-| ----------------- | -------------------------------------------------------------- |
-| Student           | Applications, shortlisted applications, interviews and offers  |
-| Recruiter         | Jobs, internships, applicants and shortlisted candidates       |
+| Dashboard | Key Statistics |
+|---|---|
+| Student | Applications, shortlisted applications, interviews and offers |
+| Recruiter | Jobs, internships, applicants and shortlisted candidates |
 | Placement Officer | Students, companies, placement drives and placement statistics |
-| Super Admin       | Users, recruiters, companies, jobs and platform activity       |
+| Super Admin | Users, recruiters, companies, jobs and platform activity |
 
 Dashboard statistics should be calculated from actual database records rather than hardcoded values.
 
@@ -413,16 +423,16 @@ Dashboard statistics should be calculated from actual database records rather th
 
 Install the following software before running CareerConnect:
 
-| Software | Requirement               |
-| -------- | ------------------------- |
-| Windows  | Windows 10/11             |
-| XAMPP    | PHP 8.3+ and MySQL        |
-| PHP      | 8.3+                      |
+| Software | Requirement |
+|---|---|
+| Windows | Windows 10/11 |
+| XAMPP | PHP 8.3+ and MySQL |
+| PHP | 8.3+ |
 | Composer | Latest compatible version |
-| Node.js  | Compatible with Vite 7    |
-| npm      | Installed with Node.js    |
-| Git      | Latest version            |
-| VS Code  | Recommended editor        |
+| Node.js | Compatible with Vite 7 |
+| npm | Installed with Node.js |
+| Git | Latest version |
+| VS Code | Recommended editor |
 
 ### 1. Clone the Repository
 
@@ -558,13 +568,13 @@ Visit:
 
 When the development `DemoDataSeeder` is executed, sample accounts are intended to be available for testing.
 
-| Role              | Demo Email                         |
-| ----------------- | ---------------------------------- |
-| Student           | `aarav.student@careerconnect.test` |
-| Student           | `meera.student@careerconnect.test` |
-| Recruiter         | `recruiter@technova.test`          |
-| Recruiter         | `recruiter@datapulse.test`         |
-| Placement Officer | `officer@careerconnect.test`       |
+| Role | Demo Email |
+|---|---|
+| Student | `aarav.student@careerconnect.test` |
+| Student | `meera.student@careerconnect.test` |
+| Recruiter | `recruiter@technova.test` |
+| Recruiter | `recruiter@datapulse.test` |
+| Placement Officer | `officer@careerconnect.test` |
 
 **Demo Password:** Check `database/seeders/DemoDataSeeder.php` for the configured local development password.
 
@@ -863,10 +873,10 @@ B.Tech Artificial Intelligence and Data Science Student.
 
 ---
 
-\<p align="center">
-&#x20; \<b>CareerConnect — Connecting Students, Recruiters and Opportunities.\</b>
-\</p>
+<p align="center">
+  <b>CareerConnect — Connecting Students, Recruiters and Opportunities.</b>
+</p>
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving the repository a star!
-\</p>
+<p align="center">
+  ⭐ If you find this project interesting, consider giving the repository a star!
+</p>
