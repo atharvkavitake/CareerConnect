@@ -437,7 +437,7 @@ Install the following software before running CareerConnect:
 ### 1. Clone the Repository
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/CareerConnect.git
+git clone https://github.com/atharvkavitake/CareerConnect.git
 
 cd CareerConnect
 ```
@@ -849,11 +849,7 @@ Potential future improvements include:
 - Additional reporting dashboards
 - Production cloud deployment
 
----
 
-## 📄 License
-
-Add an appropriate license file to the repository before declaring the project's licensing terms.
 
 ---
 
