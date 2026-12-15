@@ -20,7 +20,7 @@
 
 | Resource | Link |
 |---|---|
-| 💻 GitHub Repository | Add your CareerConnect repository URL |
+| 💻 GitHub Repository | [https://github.com/atharvkavitake/CareerConnect.git](https://github.com/atharvkavitake/CareerConnect.git) |
 | 🌐 Local Application | [http://127.0.0.1:8000](http://127.0.0.1:8000) |
 | 📘 Laravel Documentation | [Laravel 13 Documentation](https://laravel.com/docs/13.x) |
 | 🎨 Tailwind CSS Documentation | [Tailwind CSS](https://tailwindcss.com/docs) |
